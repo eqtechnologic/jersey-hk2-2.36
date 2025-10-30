@@ -1,0 +1,111 @@
+/*     */ package org.glassfish.jersey.inject.hk2;
+/*     */ 
+/*     */ import java.util.Locale;
+/*     */ import java.util.ResourceBundle;
+/*     */ import org.glassfish.jersey.internal.l10n.Localizable;
+/*     */ import org.glassfish.jersey.internal.l10n.LocalizableMessageFactory;
+/*     */ import org.glassfish.jersey.internal.l10n.Localizer;
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ public final class LocalizationMessages
+/*     */ {
+/*     */   private static final String BUNDLE_NAME = "org.glassfish.jersey.inject.hk2.localization";
+/*  19 */   private static final LocalizableMessageFactory MESSAGE_FACTORY = new LocalizableMessageFactory("org.glassfish.jersey.inject.hk2.localization", new BundleSupplier());
+/*  20 */   private static final Localizer LOCALIZER = new Localizer();
+/*     */   
+/*     */   public static Localizable localizableHK_2_UNKNOWN_ERROR(Object arg0) {
+/*  23 */     return MESSAGE_FACTORY.getMessage("hk2.unknown.error", new Object[] { arg0 });
+/*     */   }
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */   
+/*     */   public static String HK_2_UNKNOWN_ERROR(Object arg0) {
+/*  32 */     return LOCALIZER.localize(localizableHK_2_UNKNOWN_ERROR(arg0));
+/*     */   }
+/*     */   
+/*     */   public static Localizable localizableHK_2_UNKNOWN_PARENT_INJECTION_MANAGER(Object arg0) {
+/*  36 */     return MESSAGE_FACTORY.getMessage("hk2.unknown.parent.injection.manager", new Object[] { arg0 });
+/*     */   }
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */   
+/*     */   public static String HK_2_UNKNOWN_PARENT_INJECTION_MANAGER(Object arg0) {
+/*  44 */     return LOCALIZER.localize(localizableHK_2_UNKNOWN_PARENT_INJECTION_MANAGER(arg0));
+/*     */   }
+/*     */   
+/*     */   public static Localizable localizableHK_2_FAILURE_OUTSIDE_ERROR_SCOPE() {
+/*  48 */     return MESSAGE_FACTORY.getMessage("hk2.failure.outside.error.scope", new Object[0]);
+/*     */   }
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */   
+/*     */   public static String HK_2_FAILURE_OUTSIDE_ERROR_SCOPE() {
+/*  56 */     return LOCALIZER.localize(localizableHK_2_FAILURE_OUTSIDE_ERROR_SCOPE());
+/*     */   }
+/*     */   
+/*     */   public static Localizable localizableHK_2_PROVIDER_NOT_REGISTRABLE(Object arg0) {
+/*  60 */     return MESSAGE_FACTORY.getMessage("hk2.provider.not.registrable", new Object[] { arg0 });
+/*     */   }
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */   
+/*     */   public static String HK_2_PROVIDER_NOT_REGISTRABLE(Object arg0) {
+/*  68 */     return LOCALIZER.localize(localizableHK_2_PROVIDER_NOT_REGISTRABLE(arg0));
+/*     */   }
+/*     */   
+/*     */   public static Localizable localizableHK_2_CLEARING_CACHE(Object arg0, Object arg1) {
+/*  72 */     return MESSAGE_FACTORY.getMessage("hk2.clearing.cache", new Object[] { arg0, arg1 });
+/*     */   }
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */   
+/*     */   public static String HK_2_CLEARING_CACHE(Object arg0, Object arg1) {
+/*  80 */     return LOCALIZER.localize(localizableHK_2_CLEARING_CACHE(arg0, arg1));
+/*     */   }
+/*     */   
+/*     */   public static Localizable localizableHK_2_REIFICATION_ERROR(Object arg0, Object arg1) {
+/*  84 */     return MESSAGE_FACTORY.getMessage("hk2.reification.error", new Object[] { arg0, arg1 });
+/*     */   }
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */   
+/*     */   public static String HK_2_REIFICATION_ERROR(Object arg0, Object arg1) {
+/*  93 */     return LOCALIZER.localize(localizableHK_2_REIFICATION_ERROR(arg0, arg1));
+/*     */   }
+/*     */   
+/*     */   private static class BundleSupplier
+/*     */     implements LocalizableMessageFactory.ResourceBundleSupplier
+/*     */   {
+/*     */     private BundleSupplier() {}
+/*     */     
+/*     */     public ResourceBundle getResourceBundle(Locale locale) {
+/* 102 */       return ResourceBundle.getBundle("org.glassfish.jersey.inject.hk2.localization", locale);
+/*     */     }
+/*     */   }
+/*     */ }
+
+
+/* Location:              D:\ADA24_03\ada\target\build\ReleaseKit\BaseAddOnModules\eQubeADA-4.0.0.23-SNAPSHOT\Server\Installable\lib\jakarta\thirdPartyLib\jersey-hk2-2.36.jar!\org\glassfish\jersey\inject\hk2\LocalizationMessages.class
+ * Java compiler version: 8 (52.0)
+ * JD-Core Version:       1.1.3
+ */
